@@ -1,0 +1,13 @@
+API Gateway
+
+It is simple term, take client API request and map/route to correct backend service based
+on API endpoint.
+
+Load Balancer
+load balancer simply distribute traffic to multiple instances of microservice
+based on various factor like health, traffic load etc.
+
+client API request--> API gateway--> rotes--> correct end point
+
+end point-->load balancer --> routes --> instance among multiple instances --> based on various factors
+
